@@ -24,4 +24,6 @@ public class CustomerController {
     public ResponseEntity<Void> check(){
         return ResponseEntity.ok().build();
     }
+
+    //안녕하세요
 }
